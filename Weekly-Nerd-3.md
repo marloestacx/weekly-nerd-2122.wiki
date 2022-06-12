@@ -9,7 +9,7 @@ Recently, I visited De Voorhoede where they gave us a presentation about the com
 Atomic design is built up in a hierarchy, this hierarchy consists of 5 stages: atoms, molecules, organisms, templates and pages.
 Atomic design is based on chemistry, like when you combine atoms you get a molecule.
 
-<img src="/images/atomic-design-abstract-concrete.png">
+![atomic-design-abstract-concrete](https://user-images.githubusercontent.com/24413936/173233606-90339e70-2edd-4867-9f60-bb1973bf1dd9.png)
 
 ### Atoms
 
@@ -33,7 +33,7 @@ Now all the atoms, molecules and organisms are combined into a template. Templat
 
 At last, you have the pages, these pages consist of the templates with the user interface. On the pages you can see the real content and where it will be placed. On pages, the placeholder content is replaced with real content. The page state is the last state your design will go through, and it's clear what the whole page will look like.
 
-<img src="/images/instagram-atomic.png">
+![instagram-atomic](https://user-images.githubusercontent.com/24413936/173233612-e3e3dda8-0a13-484c-8a3c-ab06261370f2.png)
 
 ## Why choose atomic design
 
