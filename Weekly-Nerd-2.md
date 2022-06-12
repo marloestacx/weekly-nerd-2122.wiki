@@ -10,13 +10,13 @@ A QR Code is readable from 360 degrees (omnidirectional), this is possible becau
 
 Every QR Code has a number of black squares and dots which represent certain pieces of information. The codes can be read with a smartphone, which make them very accessible. When you phone scan the code, it translates the information into something that we can understand.
 
-<img src="/images/qr2.png">
+![qr2](https://user-images.githubusercontent.com/24413936/173233574-c6e09b28-938c-41d5-a206-cf6a58ffaaed.png)
 
 The position is used to help the scanner identify the edges of the QR Code. The format information is used to help the scanner identify what type of content the QR Code holds (URL, Text, etc.). The timing marks are used to help the scanner identify the position of rows and columns. The version information helps the scanner identify which version number the code is, and the alignment square helps the scanner identify the point of reference for alignment.
 
 Because QR Codes only use these parts to be able to scan, you can customize them a little, so people know what to expect when they get scanned. As long as you don't cover up any of the readable parts of the QR Code, you could use your company logo in the middle of it.
 
-<img src="/images/qr.jpg">
+![qr](https://user-images.githubusercontent.com/24413936/173233581-657fef86-820a-47fd-8756-b5455ee8c8eb.jpg)
 
 ### Usability
 
@@ -24,10 +24,10 @@ QR Codes can be use for all kinds of things, the data stored on a QR Code can in
 
 A few examples of what QR Codes can be used for:
 
-A link to the app store to download an app
-Authentication online to verify an account's login details
-Access to Wi-Fi by storing encrypted details such as SSID, password and encryption type
-Send and receive payment information (get people to donate)
+* A link to the app store to download an app
+* Authentication online to verify an account's login details
+* Access to Wi-Fi by storing encrypted details such as SSID, password and encryption type
+* Send and receive payment information (get people to donate)
 
 ## Sources
 
