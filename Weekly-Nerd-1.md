@@ -8,7 +8,7 @@ Recently, there has been a rise of voice interfaces by the arrival of smart spea
 
 Speech happens based on context and not on logic. This is why you can't just use a flowchart to design a voice interface, when the context is different so will be the tone of voice. Voice designers have to choose the personality of the virtual assistent and keep in mind that the voice will be use in different contexts. Outside noise is a huge factor when designing a voice interface while designing a graphic interface it's something you don't have to worry about. The hardware and software that make a conversation between you and a computer happen already exists, it's up to voice designers to design a flow that make the conversation feel natural and easy.
 
-https://miro.medium.com/max/1232/1*1UPfE7RJvbliUVsQSNWL_g.png
+![1*1UPfE7RJvbliUVsQSNWL_g](https://user-images.githubusercontent.com/24413936/173233565-2a6a7c6d-31f6-4905-902f-ed6a73fda0c9.png)
 
 ## Speech Synthesis Markup Language
 
