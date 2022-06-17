@@ -1,5 +1,3 @@
-# Weekly Nerd 3
-
 # Atomic Design
 
 Recently, I visited De Voorhoede where they gave us a presentation about the company. They explained how they used Atomic Design, and afterwards we did an assignment where we had to cut out pieces of a website and divide them into categories used in atomic design.
