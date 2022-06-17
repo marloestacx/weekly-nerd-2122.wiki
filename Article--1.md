@@ -1,4 +1,4 @@
-# Article 1 - Voice Design
+# Voice Design
 
 A Voice User Interface, or VUI, is an interface that the user interacts with by communicating vocally. Most of us are familiar with voice interfaces by interacting with automated phone systems. Voice design is used to make a conversation between you and a computer feel more natrual, the voice will sound more like a human and less like a robot. Other people who use voice tehcnology are people that are blind. Because they can't see the screen it will be read to them by using a screen reader.
 
