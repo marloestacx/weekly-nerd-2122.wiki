@@ -1,4 +1,4 @@
-# Article 2 - QR Code
+# QR Code
 
 During the corona pandemic QR Codes became more popular than ever, they were used for the health app to see who was vaccinated or at restaurants to order remotely. But QR codes have been around for a while, they were invented in 1994 in Japan by the company Denso Wave and are a type of barcode like you see on products in the supermarket. At first, they were mainly used in Japan for magazines, bus stops and on business cards. QR stands for Quick Response and is readable from any direction.
 
