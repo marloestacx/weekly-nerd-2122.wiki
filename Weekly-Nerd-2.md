@@ -1,10 +1,8 @@
-# Weekly Nerd 2
-
-## QR Code
+# Article 2 - QR Code
 
 During the corona pandemic QR Codes became more popular than ever, they were used for the health app to see who was vaccinated or at restaurants to order remotely. But QR codes have been around for a while, they were invented in 1994 in Japan by the company Denso Wave and are a type of barcode like you see on products in the supermarket. At first, they were mainly used in Japan for magazines, bus stops and on business cards. QR stands for Quick Response and is readable from any direction.
 
-### How does it work?
+## How does it work?
 
 A QR Code is readable from 360 degrees (omnidirectional), this is possible because of the position of the detection patterns which are located at the 3 corners of the QR Code. These patterns guarantee that the QR Code is readable at high speed without being bothered by the background noise.
 
@@ -18,7 +16,7 @@ Because QR Codes only use these parts to be able to scan, you can customize them
 
 ![qr](https://user-images.githubusercontent.com/24413936/173233581-657fef86-820a-47fd-8756-b5455ee8c8eb.jpg)
 
-### Usability
+## Usability
 
 QR Codes can be use for all kinds of things, the data stored on a QR Code can include website URLs's, phone numbers or up to 4000 characters of text.
 
