@@ -69,7 +69,6 @@ Perfomance
 * Screenreaders lezen content sneller voor - speedread 
 
 
-
 ## Rian Rietveld
 Het web voor mensen met een cognitieve beperking
 * ADHD
@@ -83,6 +82,7 @@ Tijdelijke cognitieve beperkingen
 * Moe
 * Lawaai
 
+Tips
 * Menu altijd op dezelfde plek
 * Tekst bij iconen
 * Kruimelpad bij complexe structuur 
